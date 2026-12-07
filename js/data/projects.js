@@ -69,7 +69,7 @@ let P = [
     s: [' HTML' ,'CSS'],
     a: '#22d3ee',
     b: '#8b5cf6',
-    img: '/assets/imgProjetos/Captura de tela 2026-02-15 193842.png',
+    img: 'https://github.com/claubercorrea/projetos-front-end/tree/main/login',
     demo: '',
     repo:''
   },
@@ -84,7 +84,7 @@ let P = [
     b: '#8b5cf6',
     img: '/assets/imgProjetos/qrcode.png',
     demo: '',
-    repo:''
+    repo:'https://github.com/claubercorrea/projetos-front-end/tree/main/codigoQR'
   },
 
 
@@ -92,13 +92,13 @@ let P = [
     c: 'front',
     full: 0,
     n: 'Perfil de contatos',
-    d: 'Tela de login simples e responsiva. ',
+    d: 'banner de contato e responsiva. ',
     s: [' HTML' ,'CSS'],
     a: '#22d3ee',
     b: '#8b5cf6',
     img: '/assets/imgProjetos/mobil.png ' ,
     demo: '',
-    repo:''
+    repo:'https://github.com/claubercorrea/projetos-front-end/tree/main/perfil'
   },
   
 //     c: 'front',
