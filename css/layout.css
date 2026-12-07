@@ -91,11 +91,13 @@ section {
 
 .sh {
     display: flex;
-    justify-content: space-between;
+    /* justify-content: space-between; */
+    justify-content: center;
     align-items: end;
     gap: 20px;
     flex-wrap: wrap;
     margin-bottom: 36px
+
 }
 
 .sh p {

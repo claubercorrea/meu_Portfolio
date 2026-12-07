@@ -69,9 +69,9 @@ let P = [
     s: [' HTML' ,'CSS'],
     a: '#22d3ee',
     b: '#8b5cf6',
-    img: 'https://github.com/claubercorrea/projetos-front-end/tree/main/login',
+    img: '/assets/imgProjetos/login.png',
     demo: '',
-    repo:''
+    repo:'https://github.com/claubercorrea/projetos-front-end/tree/main/login'
   },
 
     {
@@ -92,7 +92,7 @@ let P = [
     c: 'front',
     full: 0,
     n: 'Perfil de contatos',
-    d: 'banner de contato e responsiva. ',
+    d: 'banner de contato. ',
     s: [' HTML' ,'CSS'],
     a: '#22d3ee',
     b: '#8b5cf6',

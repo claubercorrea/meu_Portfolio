@@ -81,6 +81,8 @@ h1 {
     margin: 22px 0 18px
 }
 
+
+
 h1 span {
     background: linear-gradient(110deg, var(--cyan), var(--violet) 60%, var(--cyan));
     background-size: 200% auto;
