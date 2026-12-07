@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="Portfólio de Clauber Correa, desenvolvedor Full Stack.">
+  <!-- Bootstrap Icons CDN -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css" />
+
+
+
+  <link rel="icon" href="assets/icons/favicon.svg">
+  <title>Clauber Correa – Desenvolvedor Full Stack</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+
+</head>
+
+<body class=" page-enter principal">
+  <nav>
+    <div class="wrap">
+      <a class="logo" href="#top">&lt;<b>CLAUBER CORREA</b>/&gt;</a>
+      <button class="menu" id="menu" aria-label="Abrir menu">Menu</button>
+      <ul id="links">
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#projetos">Projetos</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header id="top" class="page-enter">
+    <div class="wrap hero">
+      <div>
+        <span class="status"><i></i>Disponível para estágia</span>
+        <h1>Olá, eu sou<br><span>Clauber Correa</span></h1>
+        <p class="role" id="role" aria-label="Desenvolvedor Full Stack"></p>
+        <!-- <p class="lead">Construo aplicações completas, do banco de dados à interface, com código limpo, performance e
+          uma experiência que dá gosto de usar.</p> -->
+        <p class="lead">Estudante de Ciência da Computação buscando estágio em desenvolvimento.
+          Crio aplicações web do banco de dados à interface com foco em código limpo e aprendizado contínuo.</p>
+
+
+        <div class="cta"><a class="btn primary" href="#projetos">Ver projetos</a><a class="btn" href="#contato">Falar
+            comigo</a></div>
+        <div class="stats">
+          <div><strong data-n="23">0</strong>projetos</div>
+          <!-- <div><strong data-n="5">0</strong>anos de experiência</div> -->
+          <div><strong data-n="12">0</strong>tecnologias</div>
+        </div>
+      </div>
+      <div class="photo">
+        <div class="frame">
+          <div class="in"><img id="avatar" alt="Foto de Clauber Correa" src="assets/clauber.png"></div>
+        </div>
+        <span class="chip c1">&lt;React /&gt;</span><span class="chip c2">Node.js</span><span
+          class="chip c3">PostgreSQL</span>
+
+      </div>
+    </div>
+  </header>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="track" id="track"></div>
+  </div>
+
+  <main>
+    <section id="sobre">
+      <div class="wrap rv">
+        <div class="sh">
+          <h2>Do banco de dados<br>ao pixel na tela</h2>
+          <p>Trabalho nas duas pontas: modelo dados e APIs com cuidado e desenho interfaces rápidas, acessíveis e
+            agradáveis.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- <section id="projetos"  style="padding-top:0">
+      <div class="wrap rv">
+        <div class="sh" >
+          <h2>Projetos</h2>
+          <p>Uma seleção do que construí. Filtre por área para ver o que mais importa para você.</p>
+        </div>
+      
+        <div class="filters" id="filters" role="group"  aria-live="shadow-lg" aria-label="Filtrar projetos" onclick="window.scrollbars({ top: 400, behavior: 'smooth' })">
+          <span class="pill" id="pill"></span>
+          <button aria-pressed="true" data-f="all">Todos</button>
+          <button aria-pressed="false" data-f="full">Full Stack</button>
+          <button aria-pressed="false" data-f="front">Front-end</button>
+          <button aria-pressed="false"data-f="back">Backend</button>
+            <button aria-pressed="false" data-f="db">SQL</button>
+          <button aria-pressed="false" data-f="EG">Engenharia de sofware</button>
+            
+        </div>
+        <div class="grid" id="grid"></div>
+      </div>
+      
+    </section> -->
+
+    <section id="projetos" style="padding-top:0">
+      <div class="wrap rv">
+        <div class="sh">
+          <h2>Projetos</h2>
+          <p>Uma seleção do que construí. Filtre por área para ver o que mais importa para você.</p>
+        </div>
+        <div class="filters" id="filters" role="group" aria-label="Filtrar projetos">
+          <span class="pill" id="pill"></span>
+          <button aria-pressed="true" data-f="all">Todos</button><button aria-pressed="false" data-f="full">Full
+            Stack</button><button aria-pressed="false" data-f="front">Front-end</button>
+            <button aria-pressed="false"data-f="back">Backend</button>
+            
+            <button aria-pressed="false" data-f="db">Database</button>
+            <button  aria-pressed="false" data-f="EG">Engenharia de Software</button>
+        </div>
+        <div class="pmenu" id="pmenu">
+          <button type="button" class="pmenu-btn" id="pmenuBtn" aria-haspopup="listbox" aria-expanded="false"
+            aria-controls="pmenuList">
+            <span><span class="k">Área</span><span id="pmenuLabel">Todos</span></span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="m6 9 6 6 6-6" />
+            </svg>
+          </button>
+          <ul class="pmenu-list show" id="pmenuList" role="listbox" aria-label="Filtrar projetos por área" hidden>
+            <li><button type="button" role="option" data-f="all" aria-selected="true">Todos</button></li>
+            <li><button type="button" role="option" data-f="full" aria-selected="false">Full Stack</button></li>
+            <li><button type="button" role="option" data-f="front" aria-selected="false">Front-end</button></li>
+            <li><button type="button" role="option" data-f="back" aria-selected="false">Backend</button></li>
+            <li><button type="button" role="option" data-f="db" aria-selected="false">Database</button></li>
+            <li><button type="button" role="option" data-f="EG" aria-selected="false">Engenharia de Software</button>
+            </li>
+          </ul>
+        </div>
+        <div class="grid" id="grid"></div>
+      </div>
+    </section>
+
+
+    <section id="skills">
+      <div class="wrap rv">
+        <div class="sh">
+          <h2>Stack</h2>
+          <p>Ferramentas que uso no dia a dia.</p>
+        </div>
+        <div class="skills" id="sk">
+          <div class="sk">
+            <h3>Front-end</h3>
+            <div class="bar">HTML / CSS<i style="--w:92%"></i></div>
+
+            <div class="bar">React / React Native<i style="--w:92%"></i></div>
+            <!-- <div class="bar">React / Next.js<i style="--w:92%"></i></div> -->
+
+            <div class="bar">TypeScript<i style="--w:88%"></i></div>
+            <div class="bar">CSS / Tailwind<i style="--w:90%"></i></div>
+          </div>
+          <div class="sk">
+            <h3>Backend</h3>
+            <div class="bar">Node.js<i style="--w:90%"></i></div>
+            <div class="bar">ASPNET<i style="--w:90%"></i></div>
+
+            <div class="bar">APIs REST <i style="--w:86%"></i></div>
+            <!-- <div class="bar">APIs REST / GraphQL<i style="--w:86%"></i></div> -->
+
+            <!-- <div class="bar">Docker<i style="--w:78%"></i></div> -->
+          </div>
+          <div class="sk">
+            <h3>Database</h3>
+            <div class="bar">PostgreSQL<i style="--w:88%"></i></div>
+            <div class="bar">MySQL<i style="--w:82%"></i></div>
+            <!-- <div class="bar">MongoDB<i style="--w:82%"></i></div> -->
+            <!-- <div class="bar">Redis<i style="--w:74%"></i></div> -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <section id="contato">
+      <div class="wrap rv">
+        <div class="contact">
+          <h2>Vamos construir algo juntos?</h2>
+          <p>Em busca de uma oportunidade de estágio em desenvolvimento. Me chame e respondo rápido.</p>
+          <div class="cta" style="justify-content:center"><a class="btn primary"
+              href="mailto:clauber.ro@outlook.com">Enviar e-mail</a><a class="btn"
+              href="https://github.com/claubercorrea">GitHub</a><a class="btn"
+              href="https://www.linkedin.com/in/clauber-correa/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+
+  </main>
+  <footer>Direitos autorais reservados ©2026 Clauber Correa</footer>
+  <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+    integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+    crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.min.js"
+    integrity="sha384-89aa4glufciPv46aKltztWQEmk+Tu9W2RhzXr6VcnUUEub7F8+06RcL2RYLCOHUq"
+    crossorigin="anonymous"></script>
+<script src="/js/components/animacao.js"></script>
+  <script src="js/data/projects.js"></script>
+  <script src="js/components/thumbs.js"></script>
+  <script src="js/components/projects.js"></script>
+  <script src="js/effects/typing.js"></script>
+  <script src="js/effects/marquee.js"></script>
+  <script src="js/components/photo.js"></script>
+  <script src="js/components/menu.js"></script>
+  <script src="js/effects/reveal.js"></script>
+  <script src="js/effects/glow.js"></script>
+
+</body>
+
+</html>
