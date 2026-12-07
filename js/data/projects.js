@@ -69,7 +69,7 @@ let P = [
     s: [' HTML' ,'CSS'],
     a: '#22d3ee',
     b: '#8b5cf6',
-    img: '/assets/imgProjetos/login.png',
+    img: '/assets/imgProjetos/Captura de tela 2026-02-15 193842.png',
     demo: '',
     repo:'https://github.com/claubercorrea/projetos-front-end/tree/main/login'
   },
