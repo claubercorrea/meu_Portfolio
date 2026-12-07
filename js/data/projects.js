@@ -14,7 +14,7 @@ let P = [
     a: '#22d3ee',
     b: '#8b5cf6',
     img: '/assets/imgProjetos/contato.png',
-    repor:'https://github.com/claubercorrea/Gerenciador_contatos',
+    repo:'https://github.com/claubercorrea/Gerenciador_contatos',
     demo:''
   },
 
@@ -44,7 +44,7 @@ let P = [
     b: '#8b5cf6',
     img: '/assets/imgProjetos/JordanShow.png' ,
     demo: '',
-    repor:'https://github.com/claubercorrea/JordanShow'
+    repo:'https://github.com/claubercorrea/JordanShow'
   },
 
   
@@ -58,7 +58,7 @@ let P = [
     b: '#8b5cf6',
     img: '/assets/imgProjetos/studio.png' ,
     demo: '',
-    repor:'https://github.com/claubercorrea/Studio-Ghibli'
+    repo:'https://github.com/claubercorrea/Studio-Ghibli'
   },
 
   {
@@ -71,7 +71,7 @@ let P = [
     b: '#8b5cf6',
     img: '/assets/imgProjetos/Captura de tela 2026-02-15 193842.png',
     demo: '',
-    repor:''
+    repo:''
   },
 
     {
@@ -84,7 +84,7 @@ let P = [
     b: '#8b5cf6',
     img: '/assets/imgProjetos/qrcode.png',
     demo: '',
-    repor:''
+    repo:''
   },
 
 
@@ -98,7 +98,7 @@ let P = [
     b: '#8b5cf6',
     img: '/assets/imgProjetos/mobil.png ' ,
     demo: '',
-    repor:''
+    repo:''
   },
   
 //     c: 'front',
@@ -122,7 +122,7 @@ let P = [
     b: '#22d3ee',
     img: '/assets/imgProjetos/formula1-api.png',
   
-    repor:'https://github.com/claubercorrea/ListaFilmes'
+    repo:'https://github.com/claubercorrea/ListaFilmes'
   },
 
 
@@ -136,7 +136,7 @@ let P = [
     b: '#22d3ee',
     img: '/assets/imgProjetos/lista de filmes.png',
     demo: '',
-    repor:''
+    repo:''
   },
 
 //   {
@@ -183,7 +183,7 @@ let P = [
     b: '#fbbf24',
     img: '/assets/imgProjetos/modelo logico.png',
   
-    repor:'https://github.com/claubercorrea/banco-de-dados'
+    repo:'https://github.com/claubercorrea/banco-de-dados'
   
 
   },
